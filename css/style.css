@@ -1,0 +1,43 @@
+ h1{
+             font-size: 50;
+   color:darkgreen
+          }
+#b1{
+   color: dodgerblue
+          }
+#b2{
+   color:crimson
+          }    
+#y1{
+   color: chartreuse
+          }
+          
+th，td{
+            
+        border-color: blueviolet;
+        border:solid 3px brown;
+        padding: 10px;
+          }
+th{
+        background-color:fuchsia;
+          }
+table{
+        width: 70%;
+          }
+.nav1 ul li{
+    list-style-type: none;
+    display: inline;
+    margin:  48px 80px;
+}
+.nav1 ul{
+    background-color: #cee11d;
+    padding: 5px;
+    margin: 0;
+}
+.nav1 ul li a{
+    color: brown;
+}
+.navi ul li a:hover{
+    color: rgba(221, 67, 207, 0.51);
+}
+          
